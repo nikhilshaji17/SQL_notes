@@ -1,0 +1,6 @@
+To select the distinct values from a column of a table, you use the DISTINCT operator
+
+SELECT DISTINCT
+	column
+FROM
+	tablename;

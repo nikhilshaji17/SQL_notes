@@ -1,0 +1,19 @@
+DDL - Data Definition Language. Includes CREATE TABLE, ALTER TABLE and DROP TABLE
+
+DML - Data Manipulation Language. Includes SELECT, INSERT etc
+
+Most SQL statements follow a pattern:
+
+Verb (Action): is the action you want the database to do, such as SELECT, INSERT, UPDATE, and DELETE.
+Subject (Target): is the database object you work with, such as a table.
+Condition (Filter): choose which data you’re interested in.
+
+Date literals are in the format ‘yyyy-mm-dd’, for example '2000-12-31' is December 31, 2000.
+
+Time literals are in the format 'hh:mm:ss' such as '12:45:30'
+
+Timestamp literals use the format 'yyyy-mm-dd hh:mm:ss' such as '2000-12-31 12:45:30'
+
+Keywords - Select, insert, from etc. These are case sensitive
+
+Combinations of literals, identifiers, and operators that produce a value. For example, salary * 1.10 (calculates a 10% raise)

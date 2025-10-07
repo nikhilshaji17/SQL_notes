@@ -1,0 +1,19 @@
+The ORDER BY is an optional clause of the SELECT statement. 
+	The ORDER BY clause allows you to sort the result set by one or 
+	more sort expressions in ascending and/or descending order.
+
+SELECT
+  column
+FROM
+  table_name
+ORDER BY
+  sort_expression [ASC | DESC];
+
+In SQL, NULL is a marker that indicates missing data or unknown value. 
+	NULL is special because you cannot compare it with any value.
+
+If you want to sort rows by a column that has NULL, you can have an option to place NULLs before or after other regular values:
+	ORDER BY sort_expression NULLS FIRST
+	or
+	ORDER BY sort_expression NULLS LAST
+

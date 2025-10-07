@@ -1,0 +1,22 @@
+SELECT:
+The SELECT statement allows you to retrieve data from one or more tables.
+
+SELECT
+  select_list
+FROM
+  table_name;
+
+SELECT
+  column1,
+  column2,
+  column3
+FROM
+  table_name;
+
+
+We can use SELECT to display columns from multiple tables:
+SELECT * FROM table_1, table_2;
+
+If 2 tables have the same column name, we cannot display that column. But if the 
+	column names are different, we can display them.
+
